@@ -5,7 +5,7 @@ import About from "./pages/About";
 
 const myRouter = createBrowserRouter([
     {
-        path: "/0",
+        path: "/",
         element: <Layout />,
         children: [
             {
